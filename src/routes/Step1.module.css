@@ -1,0 +1,42 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.post {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.postMeta {
+  color: #666;
+  font-size: 0.875rem;
+}
+
+.comments {
+  margin-top: 0.75rem;
+  padding-left: 1rem;
+  border-left: 3px solid #eee;
+}
+
+.commentsHeading {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.comment {
+  margin-bottom: 0.5rem;
+}
+
+.commentContent {
+  margin: 0;
+}
+
+.commentMeta {
+  color: #666;
+  font-size: 0.75rem;
+  margin: 0;
+}

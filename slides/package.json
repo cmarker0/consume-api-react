@@ -1,0 +1,18 @@
+{
+	"name": "consume-api-react-slides",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"build": "slidev build",
+		"start": "slidev --open",
+		"dev": "slidev --open",
+		"export": "slidev export"
+	},
+	"dependencies": {
+		"@slidev/cli": "^52.12.0",
+		"@slidev/theme-default": "latest"
+	},
+	"devDependencies": {
+		"playwright-chromium": "latest"
+	}
+}
